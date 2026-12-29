@@ -467,14 +467,14 @@
     id="authBackdrop"
     onclick="closeAuthOnBackdrop(event)"
 >
-
     <div class="auth-modal">
 
         <h3 id="authTitle">Đăng nhập</h3>
 
         <form onsubmit="submitAuth(event)">
 
-            <div class="auth-field">
+            <!-- TÊN TÀI KHOẢN: CHỈ HIỆN KHI ĐĂNG KÝ -->
+            <div class="auth-field" id="usernameField">
 
                 <label for="authUsername" id="usernameLabel">
                     Tên tài khoản
@@ -483,12 +483,31 @@
                 <input
                     type="text"
                     id="authUsername"
-                    required
                     autocomplete="username"
+                    minlength="3"
+                    maxlength="24"
                 >
 
             </div>
 
+            <!-- EMAIL -->
+            <div class="auth-field">
+
+                <label for="authEmail" id="emailLabel">
+                    Email
+                </label>
+
+                <input
+                    type="email"
+                    id="authEmail"
+                    required
+                    autocomplete="email"
+                    placeholder="example@gmail.com"
+                >
+
+            </div>
+
+            <!-- MẬT KHẨU -->
             <div class="auth-field">
 
                 <label for="authPassword" id="passwordLabel">
@@ -499,7 +518,24 @@
                     type="password"
                     id="authPassword"
                     required
+                    minlength="8"
                     autocomplete="current-password"
+                >
+
+            </div>
+
+            <!-- XÁC NHẬN MẬT KHẨU: CHỈ HIỆN KHI ĐĂNG KÝ -->
+            <div class="auth-field" id="confirmPasswordField">
+
+                <label for="authConfirmPassword">
+                    Xác nhận mật khẩu
+                </label>
+
+                <input
+                    type="password"
+                    id="authConfirmPassword"
+                    minlength="8"
+                    autocomplete="new-password"
                 >
 
             </div>
@@ -529,7 +565,6 @@
         </form>
     </div>
 </div>
-
 
 <!-- JAVASCRIPT CHÍNH -->
 <script src="js/app.js"></script>
