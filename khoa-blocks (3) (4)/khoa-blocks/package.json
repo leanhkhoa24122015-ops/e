@@ -1,0 +1,9 @@
+{
+  "name": "khoa-blocks",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Khoa Blocks educational Blockly workspace",
+  "scripts": {
+    "start": "vercel dev"
+  }
+}
