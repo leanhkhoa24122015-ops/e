@@ -27,7 +27,7 @@ jobs:
       - name: Upload website files
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+             path: "khoa-blocks (3) (4)/khoa-blocks"
 
   deploy:
     needs: build
